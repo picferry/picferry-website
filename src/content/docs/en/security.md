@@ -3,7 +3,7 @@ title: Security
 description: Authentication and local-data boundaries, plus safety guidance for copying, migration, explicit deletion, and cancellation.
 ---
 
-See the [Privacy Policy](/en/privacy/) (last updated: 2026-11-03) for Android authentication, local data, cleanup boundaries, and contact details. Website data handling is covered separately in the policy.
+See the [Privacy Policy](/en/privacy/) for consent, account security and data management on every platform.
 
 ## Unofficial status and network boundaries
 
@@ -15,7 +15,7 @@ The current app connects directly from the local device to vendor services. No P
 
 - **iCloud**: the Apple ID and password enter the app's authentication flow, followed by two-factor authentication when prompted. The China mainland account region is supported. It would be inaccurate to say that the password never enters the app.
 - **Xiaomi and vivo**: use official web authentication or import a Cookie file, depending on the platform. Cookies and sessions can confer account access and should be treated as credentials. See [Status](/en/status/#vendors-and-authentication) for available entry points.
-- **OPPO**: enabled platforms complete official web sign-in, after which the app reads and saves cookies/sessions. OnePlus and realme use the same OPPO cloud service. HarmonyOS issues no credentials until login isolation is accepted.
+- **OPPO**: enabled platforms complete official web sign-in, after which the app reads and saves cookies/sessions. OnePlus and realme use the same OPPO cloud service. HarmonyOS sign-in pages share website storage.
 - **HUAWEI and HONOR**: not part of the current ordinary add-account flow.
 
 Use devices and authentication pages you trust. Enter passwords and verification codes yourself through the app or vendor authentication interface, and use sanitized information when reporting issues.
@@ -26,7 +26,7 @@ The app stores account configuration, Cookie/session files, and preview/metadata
 
 - Keep cookies, session files, account configuration, and caches on access-controlled devices and in protected directories. Use protected backups for this data.
 - Use sanitized copies of public logs, screenshots, issues, and PRs, removing passwords, verification codes, cookies, sessions, account/device identifiers, and signed media URLs.
-- **On Android, removing an account clears its in-app configuration and associated securely saved passwords.** It does not clear sessions, caches, downloaded media, or cloud content; Xiaomi and vivo WebView cookies remain. It does not sign you out of the vendor service or revoke authorization. Clearing app data or uninstalling clears app-private data, while media in user-selected directories and the system library remains. To revoke a session, use the vendor's account-security controls and separately address remaining local data.
+- **Removing an account** clears the connection, saved passwords, managed sessions and current gallery cache. Withdraw consent in Settings to clear all connections and older caches. Downloads, selected external files and cloud originals remain. Revoke provider sessions at the provider.
 
 ## Copying, migration, and explicit deletion
 

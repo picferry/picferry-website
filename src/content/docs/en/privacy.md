@@ -1,74 +1,66 @@
 ---
 title: Privacy Policy
-description: Authentication, local data, third-party services, and privacy contact details for PicFerry on Android, with separate website data handling information.
+description: How PicFerry handles cloud connections, private media, consent and local data.
 ---
 
-Last updated: 2026-11-03
+相册摆渡 PicFerry · Version 2026-12-23
 
-## Scope and developer
+Operated by 李偲. Privacy contact [service1@jqknono.com](mailto:service1@jqknono.com). This policy covers HarmonyOS, Android, iOS, Windows, macOS, Linux and the web preview, depending on the features available. PicFerry is free and has no advertising, analytics or crash reporting SDK. We provide no PicFerry cloud accounts or server for receiving your photos.
 
-This policy describes data handling for the **PicFerry Android app** and this website. It does not extend Android password storage or other implementation details into promises for every platform. PicFerry is an unofficial cloud photo tool developed by **jqknono**. The privacy contact is [jqknono@gmail.com](mailto:jqknono@gmail.com). The Chinese policy address is [https://picferry.jqknono.com/privacy/](https://picferry.jqknono.com/privacy/).
+## Your choices
 
-The app is free, has no ads or in-app purchases, and has no account system of its own. An “account” in the app is a connection you add to a third-party cloud service, not an account registered with PicFerry. The current ordinary add-account flow on Android offers iCloud, Xiaomi, vivo, and OPPO; HUAWEI and HONOR are not part of that flow. PicFerry is not provided or endorsed by these vendors.
+On first use and after material changes, review this policy and separately decide whether to allow sensitive data processing. Only after both approvals do we load cloud connections and resume sessions. You can decline and explore offline samples. Declining pauses cloud access. You can clear data from older installations in Settings. Your choice and the applicable version are stored locally.
 
-The app also has a public offline sample entry: you can browse 8 bundled composite images and 2 short videos with no sign-in. The synthetic samples are not real people, private albums, or a vendor cloud library, and they do not replace official authentication. Real cloud services still require the matching vendor account.
+**Passwords, verification codes, cookies and tokens can grant access to your accounts. Photos and videos may reveal faces and precise locations. Disclosure can lead to account misuse or reveal your whereabouts.** Only connect accounts you own or are authorized to manage. We need this information for authentication and to browse or manage originals at your request. We do not identify people from photos or request live location.
 
-## Sign-in and authentication information
+## Personal information collected
 
-The app processes authentication information to connect to the cloud photo service you choose:
+**Connecting accounts.** We save provider, local label, Apple account, region, paths and connection settings on this device. For iCloud, PicFerry processes the password to generate authentication proofs and forwards verification codes when needed. Saving passwords is off for new accounts. When enabled, verified passwords go to system secure storage, including Asset Store on HarmonyOS. Existing choices are retained. Xiaomi, vivo and OPPO use provider webpages. PicFerry reads matching cookies and tokens and saves sessions. Desktop users can select external credential files.
 
-| Service | Data handling on Android |
-| --- | --- |
-| iCloud | You enter your Apple account and password in the app, which sends them to Apple for authentication, with two-factor authentication as required by Apple. The app processes the password; it is not entered solely on a vendor webpage. Optional secure password storage is enabled by default, and you can turn it off. Secure password storage does not mean all local data is encrypted. |
-| Xiaomi, vivo, OPPO | You authenticate on the vendor's official sign-in page in a WebView, and the vendor receives the sign-in form information. After sign-in, the app reads and locally saves cookies/sessions for subsequent cloud photo access. The webpage may also retain cookies and other browser data. |
+**Session refresh.** On startup we try to restore configured iCloud, Xiaomi and vivo sessions. Connected Xiaomi accounts refresh every 120 seconds in the foreground. The timer pauses in the background and refresh resumes on return. Rotated credentials may be saved. Requests already started may complete.
 
-Cookies/sessions can confer account access and are sensitive authentication information. Authentication and media operations connect directly to vendor services, rather than through a PicFerry-operated business relay server. Third-party sign-in pages and vendor services receive authentication information, IP addresses, device or browser request information, and requests for albums, media previews, downloads, or deletion. Their processing is also governed by their respective policies and account settings.
+**Browsing, downloads and deletion.** We process album and file identifiers, names, sizes, types, dates, addresses, metadata including possible locations, previews and originals to display, play, save, check for duplicates and delete on request. Progress, save locations, receipts and errors are processed on device. Installed apps include eight synthetic images and two videos for local use. Sample copies only enter your library or a folder when saved. Web preview does not download real cloud files or store passwords.
 
-## Local configuration, media, and network requests
+Deleting a demo copy only affects local samples. You can restore them from the bundled assets. You manage any copies you saved separately.
 
-- **Account configuration and sessions**: connection settings and cookies/sessions are stored locally on the device so you can continue using added cloud services.
-- **Gallery metadata and preview caches**: album and media-entry metadata, photo thumbnails, or preview caches are stored locally for browsing and to reduce repeated loading. This does not mean every cloud original has been downloaded to the device.
-- **Bundled offline samples**: the target public offline entry ships 8 composite images and 2 short videos with the app. Browsing and temporary playback stay on the device and do not upload these synthetic files as your private media. Demo copies reach the system library or a user-selected directory only when you choose to save them.
-- **Downloaded photos and videos**: media is saved to the system library or a user-selected directory as you request, using the access Android provides for that destination. Your other apps or system services may manage those locations and their backups.
-- **Cloud operations**: browsing, previewing, downloading, and deletion or migration you select send requests to the relevant vendor. Cloud deletion, removing a local connection, and deleting demo copies are different actions. Review the scope before confirming; see [Security](/en/security/).
+**Device permissions.** Networking is needed for authentication and media transfer. HarmonyOS uses INTERNET and GET_NETWORK_INFO so sign-in pages can detect connectivity. System version informs compatibility. HarmonyOS confirms saving through a system dialog for up to 100 items at a time and checks only assets identified by this app’s receipts. Android 10 and later use MediaStore for saves and duplicate checks. Android 9 and earlier request permission to write to external storage when saving. On iOS, saving to account albums and checking for duplicates require full Photos access. The app caches local album identifiers. Manage permissions in system settings. You can still browse if you decline, but saving and duplicate checks may be limited. Desktop apps save to a folder you choose.
 
-The app has no integrated first-party analytics, advertising, or crash reporting. This describes the app itself, not an absence of data processing by third-party webpages, vendor services, or the device system. It is not a privacy audit of every dependency.
+## Sharing with third parties
 
-## Retention and cleanup
+Your device connects directly to the provider you select. It receives your IP address, browser or client identifiers, authentication data, media identifiers and requests to look up, download or delete items. **Data may be transmitted and processed abroad based on your account region and provider infrastructure.** The provider’s local terms govern processing entities, location and retention. We do not aggregate your library on our servers for sale or advertising.
 
-Local retention depends on your use, cache eviction, and active cleanup, rather than a single fixed number of days. Account configuration and sessions support ongoing connections; caches arise during use and are subject to cache eviction; you manage downloaded media. Cleanup has the following boundaries:
+Apple (iCloud) receives your account, authentication proofs, verification codes and session for authentication and photo access. https://www.apple.com/legal/privacy/
 
-| Action | Data handling boundary |
-| --- | --- |
-| Delete an account in the app | Clears that account's configuration and associated securely saved passwords. It does not clear sessions, caches, or downloaded media, or delete the vendor account or cloud content. Xiaomi and vivo WebView cookies remain. This action does not mean a complete web sign-out or vendor-session revocation. |
-| Delete a demo copy | Removes only the locally saved demo copy. Bundled samples remain available to browse again or save again. This deletion affects only this device and is not cloud deletion. |
-| Clear app data or uninstall | Clears app-private data. Downloaded media in user-selected directories and the system library remains and must be managed separately in those locations. Bundled samples ship with the app and are unavailable after uninstall; demo copies already saved to the system library still need separate management. |
-| Revoke a third-party session | Use the relevant vendor's account-security or session-management settings. Removing an in-app account, clearing app data, or uninstalling does not itself revoke a session on the vendor's side. |
+Xiaomi (including REDMI and POCO) processes sign-in forms, cookies, tokens and refresh requests through official webpages and service interfaces. https://privacy.mi.com/
 
-PicFerry has no account-closure process of its own. To stop using it, remove connections, clean up local data as described above, and revoke vendor sessions as needed. Retention of cloud content and authentication records by vendors is governed by their service rules.
+vivo (including iQOO) processes sign-in forms, cookies, service-issued device identifiers and download credentials in your selected region. https://www.vivo.com.cn/
 
-## Website visits and email support
+OPPO (including OnePlus and realme) processes sign-in forms, cookies and library requests via official account and gallery pages. https://www.oppo.com/en/privacy/
 
-This section is separate from local data handling in the Android app:
+Provider websites may use their own analytics, fraud prevention or diagnostic services. See the provider’s notice for your region. HarmonyOS uses regular web storage, so sign-in state may persist between visits.
+
+**Local components.** Flutter’s shared_preferences and path_provider handle settings, caches and paths, with OpenHarmony adaptations on HarmonyOS. flutter_secure_storage (juliansteenbakker.com) and system storage manage optional passwords. file_picker (miguelruivo.com) handles paths you select. video_player (Flutter) and fvp (Wang Bin) process playback URLs and media. System WebView, WKWebView, ArkWeb or a separate desktop browser profile loads vendor pages. url_launcher opens selected links. PicFerry does not send account or library data to plugin authors. Component information is available at https://pub.dev/packages/shared_preferences , https://pub.dev/packages/path_provider , https://pub.dev/packages/flutter_secure_storage , https://pub.dev/packages/file_picker , https://pub.dev/packages/video_player , https://pub.dev/packages/fvp and https://pub.dev/packages/url_launcher .
+
+## Storage and security
+
+Account data, sessions and preferences remain until updated, removed or cleared. The preview cache has a default 1 GiB budget and evicts older items. Temporary downloads normally disappear when a task ends but can remain after interruption. Configuration, session files and caches lack uniform app-level encryption. Protect your device, backups and external folders. The in-app policy is available offline.
+
+## Withdrawal, deletion and access
+
+Use the account menu to view and correct connections. Turn off password saving to clear passwords for the account. Removing an account clears the connection, saved passwords, managed sessions and current gallery cache. On HarmonyOS, web storage is shared between sign-in pages, so other providers may require sign-in again. Clear all data to remove caches from older connections.
+
+**Settings → Privacy and data → Withdraw consent and clear account data.** Confirmation stops cloud access, cancels downloads, and clears local connections, saved passwords, managed sessions, website sign-in data, gallery caches, batch settings, cached iOS album identifiers and HarmonyOS duplicate-check receipts. Retry interrupted cleanup when prompted. In offline mode, choose “Clear local cloud account data”. Language, appearance, samples, system photos, downloads and external files remain. Some files may be downloaded again after receipts are cleared.
+
+Local cleanup does not close accounts with a provider or delete cloud originals. Contact the provider to revoke sessions, export all data or close an account. **Choosing cloud deletion or migration may affect other synced devices. Withdrawal cannot cancel requests already sent.**
+
+## Contact and children
+
+To access, copy, correct or delete information held by us, object, report a concern or make a complaint, contact [service1@jqknono.com](mailto:service1@jqknono.com). We use your email, description and necessary attachments only for verification and support. We will handle requests within 15 working days and retain correspondence only as necessary or legally required. Do not send passwords, verification codes, session files or private media. Minors should use PicFerry with a guardian. For children under 14 a guardian must handle and consent to the relevant processing.
+
+## Website visits
 
 - **ESA hosting**: this website is hosted on Alibaba Cloud ESA. The hosting service processes visits, and access logs may contain IP addresses, access times, request paths, and browser or device request information for website delivery, operation, and security. Whether logs are recorded and how long they are kept depends on the actual service configuration and provider rules. This policy does not state an unverified fixed retention period.
-- **Google Fonts**: website styles request Google Fonts (`fonts.googleapis.com` and `fonts.gstatic.com`). Font requests send IP addresses and browser request information to Google, whose policies govern that processing. This concerns website visits, not in-app Android analytics.
+- **Google Fonts**: website styles request Google Fonts (`fonts.googleapis.com` and `fonts.gstatic.com`). Font requests send IP addresses and browser request information to Google, whose policies govern that processing. This applies to visits to the website. The in-app policy is available offline.
 - **Email support**: only when you actively send an email does the developer receive your email address, message, and attachments you choose to provide, to respond, investigate your reported issue, or handle a privacy request. Email providers also process message delivery and storage. Share sanitized information where possible, keeping passwords, verification codes, cookies/sessions, and complete private media confidential.
 
-Support emails are retained as needed for correspondence, issue resolution, and necessary follow-up. You can use the contact below to ask about or request cleanup of relevant email information held by the developer. Website logs, Google font requests, and email-service processing do not mean the developer holds your in-app credentials or copies of your cloud library.
-
-## Your choices and privacy contact
-
-You choose whether to browse bundled offline samples, save demo copies, add a cloud service, enable iCloud secure password storage, browse, download, or perform cloud deletion. You can also manage app permissions in Android settings, clear app data, or uninstall, and manage remaining media and vendor sessions as described above.
-
-To ask about this policy, correct information you supplied, or request deletion of support email information held by the developer, contact [jqknono@gmail.com](mailto:jqknono@gmail.com) with only the information needed to identify your request. The developer will handle requests according to the data actually held and the actions available, asking for clarification where needed. The developer cannot remotely clear your device's private data, system library, or vendor cloud account data through email; you must perform those actions locally or through the vendor. No unverified fixed response or deletion deadline is promised here.
-
-## Security and minors
-
-Secure password storage and local storage can offer some protection, but do not imply uniform encryption or guarantee absolute security. Use trusted devices, protect device locks and backups, and sanitize logs or screenshots before sharing. See [Security](/en/security/) for further operational boundaries.
-
-Minors should use the app with appropriate guardian guidance and follow applicable legal requirements and the account and usage rules of third-party cloud services. Guardians with privacy questions about information actively supplied to the developer can use the email above. This policy does not independently set a legal age threshold or an app-store age rating.
-
-## Policy updates
-
-Changes to data handling will be reflected in revisions to this policy and its page date. The date identifies the document version; it does not mean a new local draft has been deployed or has taken effect online. The public version is the page actually published.
+[Security](/en/security/) · [中文隐私政策](https://picferry.jqknono.com/privacy/)
