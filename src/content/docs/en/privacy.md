@@ -3,15 +3,15 @@ title: Privacy Policy
 description: How PicFerry handles cloud connections, private media, consent and local data.
 ---
 
-相册摆渡 PicFerry · Version 2026-12-23
+相册摆渡 PicFerry · Version 2026-12-24
 
-Operated by 李偲. Privacy contact [service1@jqknono.com](mailto:service1@jqknono.com). This policy covers HarmonyOS, Android, iOS, Windows, macOS, Linux and the web preview, depending on the features available. PicFerry is free and has no advertising, analytics or crash reporting SDK. We provide no PicFerry cloud accounts or server for receiving your photos.
+Operated by 武汉市东湖新技术开发区迪米特网络科技工作室（个体工商户）. Privacy contact [service1@jqknono.com](mailto:service1@jqknono.com). This policy covers HarmonyOS, Android, iOS, Windows, macOS, Linux and the web preview, depending on the features available. PicFerry has no advertising, analytics or crash reporting SDK. We provide no PicFerry cloud accounts or server for receiving your photos.
 
 ## Your choices
 
-On first use and after material changes, review this policy and separately decide whether to allow sensitive data processing. Only after both approvals do we load cloud connections and resume sessions. You can decline and explore offline samples. Declining pauses cloud access. You can clear data from older installations in Settings. Your choice and the applicable version are stored locally.
+On first use and after material changes, read this policy and choose whether to agree. **Only after you agree does PicFerry load saved cloud connections and try to resume sessions.** If you decline, you can still explore offline samples and clear previously saved account data in Settings. Your choice and the policy version are stored on this device.
 
-**Passwords, verification codes, cookies and tokens can grant access to your accounts. Photos and videos may reveal faces and precise locations. Disclosure can lead to account misuse or reveal your whereabouts.** Only connect accounts you own or are authorized to manage. We need this information for authentication and to browse or manage originals at your request. We do not identify people from photos or request live location.
+**Sign-in requires account credentials. Protect your passwords, verification codes and sessions. If exposed, they could give someone else access to your library.** Only connect accounts you own or are authorized to manage. Sharing original photos or videos may reveal faces or recording locations. PicFerry does not identify people from photos or request device location permission.
 
 ## Personal information collected
 
@@ -27,7 +27,7 @@ Deleting a demo copy only affects local samples. You can restore them from the b
 
 ## Sharing with third parties
 
-Your device connects directly to the provider you select. It receives your IP address, browser or client identifiers, authentication data, media identifiers and requests to look up, download or delete items. **Data may be transmitted and processed abroad based on your account region and provider infrastructure.** The provider’s local terms govern processing entities, location and retention. We do not aggregate your library on our servers for sale or advertising.
+Your device connects directly to the cloud provider you select. **The operator does not route your account information, photos or videos through its own servers.** The provider receives your IP address, browser or client identifiers, authentication data, media identifiers and requests to look up, download or delete items as needed. See the provider’s terms and privacy policy for your account region to learn who processes your data, where it is processed and how long it is kept.
 
 Apple (iCloud) receives your account, authentication proofs, verification codes and session for authentication and photo access. https://www.apple.com/legal/privacy/
 
@@ -36,6 +36,8 @@ Xiaomi (including REDMI and POCO) processes sign-in forms, cookies, tokens and r
 vivo (including iQOO) processes sign-in forms, cookies, service-issued device identifiers and download credentials in your selected region. https://www.vivo.com.cn/
 
 OPPO (including OnePlus and realme) processes sign-in forms, cookies and library requests via official account and gallery pages. https://www.oppo.com/en/privacy/
+
+**In-app purchases.** On supported platforms, PicFerry queries Huawei AppGallery, Google Play or the Apple App Store for products and purchase status. The store handles purchases and restores. To determine which features are available, PicFerry caches the store, product ID, entitlement type, expiration, renewal and pending purchase status, and verification time on this device. It updates the cache after verification.
 
 Provider websites may use their own analytics, fraud prevention or diagnostic services. See the provider’s notice for your region. HarmonyOS uses regular web storage, so sign-in state may persist between visits.
 
