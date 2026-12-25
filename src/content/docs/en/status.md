@@ -38,6 +38,8 @@ For authentication, see [iCloud](/en/guides/icloud/), [Xiaomi](/en/guides/xiaomi
 | macOS | App stores or other independent channels | Local folder |
 | Web | UI preview only | No real cloud-service connection or download capability |
 
+The HarmonyOS app targets phones, tablets, PCs, 2-in-1 devices, and smart TVs. HarmonyOS groups PCs and 2-in-1 devices under `2in1`. Saving photos and videos requires support for the system photo library’s save dialog.
+
 Desktop batch downloads default to **UTC year/month/day (`YYYY/MM/DD`)** folders within the account directory. Single-item gallery downloads go directly into the account directory. Mobile saves use **PicFerry** archiving and do not recreate cloud album structures. Platform capabilities and website installers are verified separately.
 
 ## Downloading, migration, and deletion
