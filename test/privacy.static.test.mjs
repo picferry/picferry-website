@@ -10,7 +10,7 @@ const locales = [
     sections: ['你的选择', '已收集个人信息清单', '第三方共享清单', '存储期限与安全', '撤回、删除和查阅', '联系与未成年人', '网站访问'],
     facts: [
       /2026-12-24/, /HarmonyOS、Android、iOS、Windows、macOS、Linux 和 Web/, /同意后才加载已保存的云连接/, /应用内购买/,
-      /离线示例/, /8 张合成图和 2 段示例视频/, /新建账号默认关闭保存密码/, /Asset Store/,
+      /离线示例/, /8 张风景照片和 2 段示例视频/, /新建账号默认关闭保存密码/, /Asset Store/,
       /iCloud/, /小米/, /vivo/, /OPPO/, /Cookie 和令牌/, /前台每 120 秒/, /GET_NETWORK_INFO/,
       /运营者不通过自有服务器中转/, /所选账号区域适用的服务规则/, /撤回同意并清除账号数据/, /已保存密码/, /外部自选文件保留/, /云端原件/,
       /删除示例副本只影响本机/, /MediaStore/, /完全访问照片/, /普通网页存储/, /系统安全存储/,
@@ -23,7 +23,7 @@ const locales = [
       'Storage and security', 'Withdrawal, deletion and access', 'Contact and children', 'Website visits'],
     facts: [
       /2026-12-24/, /HarmonyOS, Android, iOS, Windows, macOS, Linux/, /Only after you agree/, /In-app purchases/,
-      /offline samples/, /eight synthetic images and two videos/, /Saving passwords is off for new accounts/,
+      /offline samples/, /eight landscape photos and two videos/, /Saving passwords is off for new accounts/,
       /Asset Store/, /iCloud/, /Xiaomi/, /vivo/, /OPPO/, /cookies and tokens/, /120 seconds/,
       /GET_NETWORK_INFO/, /does not route your account information/, /privacy policy for your account region/, /Withdraw consent and clear account data/,
       /Deleting a demo copy only affects local samples/, /MediaStore/, /full Photos access/,

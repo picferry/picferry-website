@@ -19,7 +19,7 @@ On first use and after material changes, read this policy and choose whether to 
 
 **Session refresh.** On startup we try to restore configured iCloud, Xiaomi and vivo sessions. Connected Xiaomi accounts refresh every 120 seconds in the foreground. The timer pauses in the background and refresh resumes on return. Rotated credentials may be saved. Requests already started may complete.
 
-**Browsing, downloads and deletion.** We process album and file identifiers, names, sizes, types, dates, addresses, metadata including possible locations, previews and originals to display, play, save, check for duplicates and delete on request. Progress, save locations, receipts and errors are processed on device. Installed apps include eight synthetic images and two videos for local use. Sample copies only enter your library or a folder when saved. Web preview does not download real cloud files or store passwords.
+**Browsing, downloads and deletion.** We process album and file identifiers, names, sizes, types, dates, addresses, metadata including possible locations, previews and originals to display, play, save, check for duplicates and delete on request. Progress, save locations, receipts and errors are processed on device. Installed apps include eight landscape photos and two videos for local use. Sample copies only enter your library or a folder when saved. Web preview does not download real cloud files or store passwords.
 
 Deleting a demo copy only affects local samples. You can restore them from the bundled assets. You manage any copies you saved separately.
 
